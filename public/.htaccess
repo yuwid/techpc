@@ -1,0 +1,10 @@
+Options -MultiViews
+RewriteEngine On
+RewriteBase /techpc/public/
+
+# No redirigir ficheros o carpetas reales (css, js, imágenes…)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Todo lo demás va a index.php con el segmento como parámetro url
+RewriteRule ^(.+)$ index.php?url=$1 [QSA,L]

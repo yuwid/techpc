@@ -1,7 +1,7 @@
 <?php
 // views/errors/404.php
 if (!defined('BASE_PATH')) define('BASE_PATH', dirname(__DIR__, 2));
-if (!defined('BASE_URL'))  define('BASE_URL',  'http://localhost/techpc/public');
+if (!defined('BASE_URL')) define('BASE_URL', '/techpc/public');
 
 $pageTitle = 'Error 404';
 $pageDesc  = 'La página que buscas no existe en TechPC.';

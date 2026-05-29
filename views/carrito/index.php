@@ -32,8 +32,8 @@ $pageTitle = 'Mi cesta';
     <div class="cesta-lineas">
 
       <!-- Cabecera tabla -->
-      <div class="cesta-tabla-head">
-        <span>Producto</span>
+    <div class="cesta-tabla-head">
+        <span></span> <span>Producto</span>
         <span class="text-center">Precio</span>
         <span class="text-center">Cantidad</span>
         <span class="text-right">Importe</span>
@@ -223,6 +223,7 @@ $pageTitle = 'Mi cesta';
   border: 1px solid var(--borde);
   border-top: none;
 }
+
 .cesta-linea:last-child {
   border-radius: 0 0 var(--radio) var(--radio);
 }

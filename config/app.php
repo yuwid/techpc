@@ -6,7 +6,7 @@
 
 // URL base — ajusta si XAMPP usa otro directorio
 defined('BASE_PATH') || define('BASE_PATH', dirname(__DIR__));
-define('BASE_URL',      'http://localhost/techpc/public');
+define('BASE_URL', '/techpc/public');
 
 // Rutas de carpetas públicas
 define('UPLOADS_PATH',  BASE_PATH . '/public/uploads/');

@@ -143,5 +143,5 @@ INSERT INTO especificacion_producto (id_producto,clave,valor) VALUES
 
 -- Usuarios (contrasena para ambos: Test1234!)
 INSERT INTO usuario (nombre,email,password_hash,rol) VALUES
-('Administrador','admin@techpc.local','$2y$12$LcMhbFhORuvzXPSFCz7eH.1XDUo4LkHrpMlQkm5Kk1TvvpEh7XDGG','admin'),
-('Usuario Test','test@techpc.local','$2y$12$LcMhbFhORuvzXPSFCz7eH.1XDUo4LkHrpMlQkm5Kk1TvvpEh7XDGG','cliente');
+('Administrador','admin@techpc.local','$2y$12$kt1py3x7kIDqFPMBO0yMYeTyK/3RlG/XoqgHcM0QR.cbMqZDgQjB2','admin'),
+('Usuario Test','test@techpc.local','$2y$12$kt1py3x7kIDqFPMBO0yMYeTyK/3RlG/XoqgHcM0QR.cbMqZDgQjB2','cliente');
